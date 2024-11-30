@@ -13,7 +13,7 @@ function filterArticles(articles, searchTerm, category, source) {
     });
 }
 
-// Сортировка статей по дате, заголовку или источнику
+// Сортировка статей по дате, заголовку, категории или источнику
 function sortArticles(articles, sortOption) {
     switch (sortOption) {
         case 'newest':
@@ -24,6 +24,8 @@ function sortArticles(articles, sortOption) {
             return articles.sort((a, b) => a.title.localeCompare(b.title));
         case 'source':
             return articles.sort((a, b) => a.source.localeCompare(b.source));
+        case 'category': 
+            return articles.sort((a, b) => a.category.localeCompare(b.category)); // Сортировка по категории
         default:
             return articles;
     }
