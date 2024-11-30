@@ -66,22 +66,6 @@ body {
     border-color: #6f92b0;
 }
 
-.search-button {
-    padding: 5px 15px;
-    font-size: 16px;
-    font-family: monospace;
-    background-color: #1f2028;
-    color: white;
-    border: none;
-    cursor: pointer;
-    border-radius: 4px;
-    transition: background-color 0.3s ease;
-}
-
-.search-button:hover {
-    background-color: #191a21;
-}
-
 .article-list {
     display: flex;
     flex-direction: column; 
@@ -96,7 +80,7 @@ body {
 .article-card {
     background-color: #292a2e;
     border: 1px solid #ccc;
-    padding: 100px;
+    padding: 25px;
     border-radius: 8px;
 }
 

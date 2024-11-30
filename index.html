@@ -9,7 +9,7 @@
     <body>
         <div class="header">
             <h1 class="logo">SPACE</h1>
-            <form class="search-form">
+            <form class="search-form" id="search-form">
                 <div class="search-container">
                     <label for="search-input" style="display: none;">Search</label>
                     <input type="text" id="search-input" class="search-input" placeholder="search...">
@@ -37,32 +37,18 @@
                         <option value="spacex">SpaceX</option>
                     </select>
 
-                    <button class="search-button" type="submit">go</button>
                 </div>
             </form>
         </div>
-    <div class="article-list">
-        <div class="article-card">
-            <h2>Article 1</h2>
-            <p>Short description of the article...</p>
+        <div class="article-list">
         </div>
-        <div class="article-card">
-            <h2>Article 2</h2>
-            <p>Short description of the article...</p>
+        <div class="pagination">
+            <button class="prev" id="prev-page" disabled>Prev</button>
+            <span class="page-info" id="page-info">Page 1 of N</span>
+            <button class="next" id="next-page">Next</button>
         </div>
-        <div class="article-card">
-            <h2>Article 3</h2>
-            <p>Short description of the article...</p>
-        </div>
-        <div class="article-card">
-            <h2>Article 4</h2>
-            <p>Short description of the article...</p>
-        </div>
-    </div>    
-    <div class="pagination">
-        <button class="prev" disabled>Prev</button>
-        <span class="page-info">Page 1 of N</span>
-        <button class="next">Next</button>
-    </div>    
+        <script src="js/data.js"></script>
+        <script src="js/utils.js"></script>
+        <script src="js/main.js"></script>
     </body>
 </html>

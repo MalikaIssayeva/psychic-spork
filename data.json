@@ -1,0 +1,115 @@
+{
+    "articles": [
+      {
+        "id": "1",
+        "title": "SpaceX Successfully Launches Crew Dragon",
+        "date": "2024-03-15",
+        "source": "Space News",
+        "category": "SpaceX",
+        "description": "SpaceX's Crew Dragon made history...",
+        "content": "The mission marks a significant milestone...",
+        "image": "https://example.com/image.jpg"
+      },
+      {
+        "id": "2",
+        "title": "NASA's Perseverance Rover Lands on Mars",
+        "date": "2024-02-20",
+        "source": "NASA News",
+        "category": "Mars",
+        "description": "NASA's Perseverance rover successfully landed...",
+        "content": "The rover will search for signs of ancient life...",
+        "image": "https://example.com/image2.jpg"
+      },
+      {
+        "id": "3",
+        "title": "Mars Exploration Rover Sends New Images",
+        "date": "2024-01-10",
+        "source": "ESA News",
+        "category": "Mars",
+        "description": "New images from the Mars rover show new terrains...",
+        "content": "Scientists are excited about the findings...",
+        "image": "https://example.com/image3.jpg"
+      },
+      {
+        "id": "4",
+        "title": "NASA Successfully Tests New Rocket",
+        "date": "2024-04-05",
+        "source": "NASA News",
+        "category": "NASA",
+        "description": "NASA has successfully tested its new space launch system...",
+        "content": "The rocket will be used in future missions...",
+        "image": "https://example.com/image4.jpg"
+      },
+      {
+        "id": "5",
+        "title": "SpaceX to Launch New Satellite Network",
+        "date": "2024-05-01",
+        "source": "SpaceX News",
+        "category": "SpaceX",
+        "description": "SpaceX is preparing to launch a new constellation of satellites...",
+        "content": "This network will improve global communications...",
+        "image": "https://example.com/image5.jpg"
+      },
+      {
+        "id": "6",
+        "title": "NASA Reveals New Mars Mission Plans",
+        "date": "2024-06-15",
+        "source": "NASA News",
+        "category": "Mars",
+        "description": "NASA has announced its next mission to Mars...",
+        "content": "The mission will focus on sampling soil and atmosphere...",
+        "image": "https://example.com/image6.jpg"
+      },
+      {
+        "id": "7",
+        "title": "SpaceX's Starship Prepares for First Launch",
+        "date": "2024-07-22",
+        "source": "SpaceX News",
+        "category": "SpaceX",
+        "description": "SpaceX is ready to launch its Starship rocket...",
+        "content": "The Starship aims to revolutionize space travel...",
+        "image": "https://example.com/image7.jpg"
+      },
+      {
+        "id": "8",
+        "title": "NASA's Artemis Mission to the Moon",
+        "date": "2024-08-30",
+        "source": "NASA News",
+        "category": "NASA",
+        "description": "NASA's Artemis program will take humans back to the Moon...",
+        "content": "The first uncrewed test flight is scheduled for next year...",
+        "image": "https://example.com/image8.jpg"
+      },
+      {
+        "id": "9",
+        "title": "SpaceX Develops New Falcon Heavy Rocket",
+        "date": "2024-09-12",
+        "source": "SpaceX News",
+        "category": "SpaceX",
+        "description": "SpaceX has unveiled a new version of the Falcon Heavy rocket...",
+        "content": "This new rocket will carry heavier payloads into space...",
+        "image": "https://example.com/image9.jpg"
+      },
+      {
+        "id": "10",
+        "title": "NASA Discovers New Exoplanet",
+        "date": "2024-10-14",
+        "source": "NASA News",
+        "category": "NASA",
+        "description": "NASA has discovered a new exoplanet that may have conditions for life...",
+        "content": "The discovery was made using the Kepler Space Telescope...",
+        "image": "https://example.com/image10.jpg"
+      },
+      {
+        "id": "11",
+        "title": "SpaceX Plans Mission to Mars",
+        "date": "2024-11-03",
+        "source": "SpaceX News",
+        "category": "SpaceX",
+        "description": "SpaceX has revealed plans to send humans to Mars...",
+        "content": "The mission is expected to take place within the next decade...",
+        "image": "https://example.com/image11.jpg"
+      }
+    ]
+  }
+  
