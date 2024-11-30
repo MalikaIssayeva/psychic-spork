@@ -4,14 +4,45 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="css/styles.css">
+        <title>Space News</title>
     </head>
     <body>
         <div class="header">
             <h1 class="logo">SPACE</h1>
             <form class="search-form">
-                <input type="text" placeholder="Search...">
-                <button type="submit">Go</button>
-            </form>    
+                <div class="search-container">
+                    <!-- Search Bar -->
+                    <label for="search-input" style="display: none;">Search</label>
+                    <input type="text" id="search-input" class="search-input" placeholder="Search space news...">
+
+                    <!-- Sorting Dropdown -->
+                    <label for="sort-options" style="display: none;">Sort</label>
+                    <select id="sort-options" class="dropdown">
+                        <option value="newest">Newest</option>
+                        <option value="oldest">Oldest</option>
+                        <option value="alphabetical">Alphabetical</option>
+                    </select>
+
+                    <!-- Category Filter -->
+                    <label for="category-select" style="display: none;">Category</label>
+                    <select id="category-select" class="category-select">
+                        <option value="all">All Categories</option>
+                        <option value="planets">Planets</option>
+                        <option value="missions">Missions</option>
+                        <option value="astrophysics">Astrophysics</option>
+                    </select>
+
+                    <!-- Source Filter -->
+                    <label for="source-filter" style="display: none;">Source</label>
+                    <select id="source-filter" class="dropdown">
+                        <option value="all">All Sources</option>
+                        <option value="nasa">NASA</option>
+                        <option value="esa">ESA</option>
+                        <option value="spacex">SpaceX</option>
+                    </select>
+                    <button class="search-button" type="submit">Go</button>
+                </div>
+            </form>
         </div>
     </body>
 </html>

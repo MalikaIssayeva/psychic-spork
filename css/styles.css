@@ -1,57 +1,88 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; 
+    box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    padding: 0;
     background-color: #ffffff;
 }
 
 .header {
     width: 100%;
     height: 60px;
-    background-color: #2e3943;
-    display: flex; 
-    justify-content: space-between; 
-    align-items: center; 
-    padding: 0 20px; 
-    overflow: hidden; 
+    background-color: #2e3943; /* Цвет фона хедера */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
 }
 
 .logo {
     color: #ffffff;
     font-size: 25px;
     font-family: monospace;
-    text-align: left;
-    margin: 0;
     letter-spacing: 2px;
 }
 
 .search-form {
-    display: flex; 
-    align-items: center; 
-    gap: 10px; 
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.search-form input {
-    width: 200px; 
+.search-container {
+    display: flex;
+    gap: 10px;
+}
+
+.search-input, .category-select, .dropdown {
     padding: 5px 10px;
     font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    color: #333;
 }
 
-.search-form button {
+.search-input {
+    width: 200px;
+}
+
+.category-select {
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+.category-select:focus, .search-input:focus, .dropdown:focus {
+    outline: none;
+    border-color: #6f92b0;
+}
+
+.search-button {
     padding: 5px 15px;
     font-size: 16px;
-    background-color: #6f92b0; 
-    color: white; 
-    border: none; 
-    cursor: pointer; 
-    border-radius: 4px; 
+    background-color: #6f92b0;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
 }
 
-.search-form button:hover {
-    background-color: #3e6384; 
+.search-button:hover {
+    background-color: #3e6384;
+}
+
+#article-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.article {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #ffffff;
 }
