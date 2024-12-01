@@ -1,4 +1,3 @@
-// Фильтрация статей на основе поискового запроса, категории и источника
 function filterArticles(articles, searchTerm, category, source) {
     return articles.filter(article => {
         const matchesSearch = !searchTerm || 
@@ -13,7 +12,6 @@ function filterArticles(articles, searchTerm, category, source) {
     });
 }
 
-// Сортировка статей по дате, заголовку, категории или источнику
 function sortArticles(articles, sortOption) {
     switch (sortOption) {
         case 'newest':
@@ -31,8 +29,6 @@ function sortArticles(articles, sortOption) {
     }
 }
 
-
-// Пагинация статей
 function paginateArticles(articles, currentPage, articlesPerPage) {
     const startIndex = (currentPage - 1) * articlesPerPage;
     const endIndex = startIndex + articlesPerPage;
@@ -43,13 +39,13 @@ function paginateArticles(articles, currentPage, articlesPerPage) {
     };
 }
 
-// Отображение статей на странице
+//showing articles in web page
 function renderArticles(articles) {
     const articleList = document.querySelector('.article-list');
-    articleList.innerHTML = ''; // Очистить предыдущие статьи
+    articleList.innerHTML = ''; // clean previous articles
 
     if (articles.length === 0) {
-        articleList.innerHTML = '<p>No articles found.</p>'; // Если нет статей, показать сообщение
+        articleList.innerHTML = '<p>No articles found.</p>'; 
         return;
     }
 

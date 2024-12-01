@@ -3,17 +3,15 @@ let filteredArticles = [];
 let currentPage = 1;
 const ARTICLES_PER_PAGE = 5;
 
-// Функция для загрузки статей
+// loading articles
 async function initApp() {
     try {
         document.getElementById('loading').style.display = 'block';  // Показываем состояние загрузки
 
         allArticles = await loadArticles();
 
-        // Изначальная отрисовка
         updateArticleList();
 
-        // Настройка обработчиков событий
         setupEventListeners();
     } catch (error) {
         console.error('Error with loading:', error);
@@ -23,28 +21,21 @@ async function initApp() {
     }
 }
 
-// Обновление списка статей с учетом фильтрации и сортировки
 function updateArticleList() {
     const searchTerm = document.getElementById('search-input').value;
     const category = document.getElementById('category-select').value;
     const source = document.getElementById('source-filter').value;
     const sortOption = document.getElementById('sort-options').value;
 
-    // Фильтрация и сортировка статей
     filteredArticles = filterArticles(allArticles, searchTerm, category, source);
     filteredArticles = sortArticles(filteredArticles, sortOption);
 
-    // Пагинация
     const { paginatedArticles, totalPages } = paginateArticles(filteredArticles, currentPage, ARTICLES_PER_PAGE);
-
-    // Отображение статей
     renderArticles(paginatedArticles);
-
-    // Обновление пагинации
     updatePaginationControls(totalPages);
 }
 
-// Отображение статей
+// showing articles
 function renderArticles(articles) {
     const articleList = document.querySelector('.article-list');
     articleList.innerHTML = '';
@@ -70,7 +61,7 @@ function renderArticles(articles) {
     });
 }
 
-// Показать полные детали статьи
+// for full article details
 function showArticleDetails(id) {
     const article = allArticles.find(article => article.id === id);
     const articleDetails = document.getElementById('article-details');
@@ -88,7 +79,6 @@ function showArticleDetails(id) {
     window.scrollTo(0, document.body.scrollHeight);  // Прокручиваем страницу вниз
 }
 
-// Настройка обработчиков событий
 function setupEventListeners() {
     document.getElementById('search-form').addEventListener('submit', (e) => {
         e.preventDefault();
@@ -116,7 +106,6 @@ function setupEventListeners() {
     });
 }
 
-// Обновление контроля пагинации
 function updatePaginationControls(totalPages) {
     const prevButton = document.getElementById('prev-page');
     const nextButton = document.getElementById('next-page');
@@ -128,5 +117,4 @@ function updatePaginationControls(totalPages) {
     pageInfo.textContent = `Page ${currentPage} of ${totalPages || 1}`;
 }
 
-// Инициализация при загрузке страницы
 document.addEventListener('DOMContentLoaded', initApp);

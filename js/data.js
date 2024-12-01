@@ -1,6 +1,5 @@
-let articles = []; // Глобальная переменная для хранения загруженных статей
+let articles = []; // global variable to keep articcles
 
-// Функция для загрузки статей из data.json
 async function loadArticles() {
     try {
         const response = await fetch('data.json');
@@ -16,7 +15,6 @@ async function loadArticles() {
     }
 }
 
-// Функция для получения уникальных категорий из статей
 function getUniqueCategories() {
     return ['all', 'NASA', 'SpaceX', 'Mars'];
 }
@@ -25,7 +23,7 @@ function getUniqueSources() {
     return ['all', 'Space News', 'ESA News', 'SpaceX News', 'NASA News'];
 }
 
-// Экспорт функций, если используем модули, иначе они будут глобальными
+// exporting functions if they use moduls and are global
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
         loadArticles,
