@@ -32,12 +32,12 @@
       },
       {
         "id": "4",
-        "title": "NASA Successfully Tests New Rocket",
+        "title": "NASA Successfully Tests New Rocket Engine",
         "date": "2024-04-05",
         "source": "NASA News",
         "category": "NASA",
         "description": "NASA has successfully tested its new space launch system...",
-        "content": "The rocket will be used in future missions...",
+        "content": "The American space agency successfully tested a powerful new rocket engine this week in the desert of northern Utah. The rocket booster is meant to take astronauts to the planet Mars one day. This was the second and last qualification ground test for what NASA officials are calling the “most powerful rocket in the world.” NASA is short for the National Aeronautics and Space Administration. An uncrewed test flight of NASA's Orion spacecraft is planned for 2018. Manned flights could begin within years if that test is successful. Space agency officials were pleased with the results of the test.",
         "image": "https://cdn.ren.tv/cache/1200x630/media/img/b9/12/b9128a759141147999a1996ad09e0a56b0e748be.jpg"
       },
       {
@@ -79,36 +79,6 @@
         "description": "NASA's Artemis program will take humans back to the Moon...",
         "content": "The first uncrewed test flight is scheduled for next year...",
         "image": "https://example.com/image8.jpg"
-      },
-      {
-        "id": "9",
-        "title": "SpaceX Develops New Falcon Heavy Rocket",
-        "date": "2024-09-12",
-        "source": "SpaceX News",
-        "category": "SpaceX",
-        "description": "SpaceX has unveiled a new version of the Falcon Heavy rocket...",
-        "content": "This new rocket will carry heavier payloads into space...",
-        "image": "https://example.com/image9.jpg"
-      },
-      {
-        "id": "10",
-        "title": "NASA Discovers New Exoplanet",
-        "date": "2024-10-14",
-        "source": "NASA News",
-        "category": "NASA",
-        "description": "NASA has discovered a new exoplanet that may have conditions for life...",
-        "content": "The discovery was made using the Kepler Space Telescope...",
-        "image": "https://example.com/image10.jpg"
-      },
-      {
-        "id": "11",
-        "title": "SpaceX Plans Mission to Mars",
-        "date": "2024-11-03",
-        "source": "SpaceX News",
-        "category": "SpaceX",
-        "description": "SpaceX has revealed plans to send humans to Mars...",
-        "content": "The mission is expected to take place within the next decade...",
-        "image": "https://example.com/image11.jpg"
       }
     ]
   }

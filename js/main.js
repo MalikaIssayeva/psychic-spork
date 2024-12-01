@@ -16,8 +16,8 @@ async function initApp() {
         // Настройка обработчиков событий
         setupEventListeners();
     } catch (error) {
-        console.error('Ошибка при загрузке:', error);
-        alert('Ошибка при загрузке данных.');
+        console.error('Error with loading:', error);
+        alert('Error with loading data.');
     } finally {
         document.getElementById('loading').style.display = 'none';  // Скрываем состояние загрузки
     }
@@ -85,7 +85,7 @@ function showArticleDetails(id) {
     `;
 
     articleDetails.style.display = 'block';  // Показываем детали
-    window.scrollTo(0, 0);  // Прокручиваем страницу наверх
+    window.scrollTo(0, document.body.scrollHeight);  // Прокручиваем страницу вниз
 }
 
 // Настройка обработчиков событий
