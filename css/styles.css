@@ -76,12 +76,18 @@ body {
     color: #ffffff;
 }
 
-
 .article-card {
     background-color: #292a2e;
     border: 1px solid #ccc;
     padding: 25px;
     border-radius: 8px;
+    width: 600px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    align-items: center; 
+    min-height: 200px; 
+    box-sizing: border-box;
 }
 
 .pagination {

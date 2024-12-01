@@ -23,13 +23,14 @@ function sortArticles(articles, sortOption) {
         case 'alphabetical':
             return articles.sort((a, b) => a.title.localeCompare(b.title));
         case 'source':
-            return articles.sort((a, b) => a.source.localeCompare(b.source));
+            return articles.sort((a, b) => (a.source || '').localeCompare(b.source || ''));
         case 'category': 
-            return articles.sort((a, b) => a.category.localeCompare(b.category)); // Сортировка по категории
+            return articles.sort((a, b) => (a.category || '').localeCompare(b.category || ''));
         default:
             return articles;
     }
 }
+
 
 // Пагинация статей
 function paginateArticles(articles, currentPage, articlesPerPage) {
