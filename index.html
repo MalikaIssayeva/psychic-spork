@@ -13,7 +13,7 @@
                 <div class="search-container">
                     <label for="search-input" style="display: none;">Search</label>
                     <input type="text" id="search-input" class="search-input" placeholder="search...">
-
+                    
                     <label for="sort-options" style="display: none;">Sort</label>
                     <select id="sort-options" class="dropdown">
                         <option value="newest">Newest</option>
@@ -39,13 +39,20 @@
                 </div>
             </form>
         </div>
+
+        <div id="loading" class="loading">Loading...</div>
+        
         <div class="article-list">
         </div>
+
         <div class="pagination">
             <button class="prev" id="prev-page" disabled>Prev</button>
             <span class="page-info" id="page-info">Page 1 of N</span>
             <button class="next" id="next-page">Next</button>
         </div>
+
+        <div id="article-details" class="article-details"></div>
+
         <script src="js/data.js"></script>
         <script src="js/utils.js"></script>
         <script src="js/main.js"></script>
