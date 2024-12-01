@@ -7,16 +7,16 @@
         "source": "SpaceX News",
         "category": "SpaceX",
         "description": "SpaceX's Crew Dragon made history...",
-        "content": "After nearly two decades of effort, Elon Musk’s aerospace company, SpaceX, successfully launched its first two people into orbit, ushering in a new age of human spaceflight in the United States. The flight marked the first time astronauts have launched into orbit from American soil in nearly a decade, and SpaceX is now the first company to send passengers to orbit on a privately made vehicle.\n\nThe two astronauts — veteran NASA fliers Bob Behnken and Doug Hurley — rode into space inside SpaceX’s new automated spacecraft called the Crew Dragon, a capsule designed to take people to and from the International Space Station. Strapped inside the sleek, gumdrop-shaped capsule, the duo lifted off on top of SpaceX’s Falcon 9 rocket from NASA’s Kennedy Space Center in Florida at 3:22PM ET on Saturday. The rocket dropped the Crew Dragon off in orbit about 12 minutes later. Now, the pair will spend roughly the next day in orbit before attempting to dock with the International Space Station on Sunday morning.",
+        "content": "After nearly two decades of effort, Elon Musk's aerospace company, SpaceX, successfully launched its first two people into orbit, ushering in a new age of human spaceflight in the United States. The flight marked the first time astronauts have launched into orbit from American soil in nearly a decade, and SpaceX is now the first company to send passengers to orbit on a privately made vehicle.\n\nThe two astronauts — veteran NASA fliers Bob Behnken and Doug Hurley — rode into space inside SpaceX’s new automated spacecraft called the Crew Dragon, a capsule designed to take people to and from the International Space Station. Strapped inside the sleek, gumdrop-shaped capsule, the duo lifted off on top of SpaceX’s Falcon 9 rocket from NASA’s Kennedy Space Center in Florida at 3:22PM ET on Saturday. The rocket dropped the Crew Dragon off in orbit about 12 minutes later. Now, the pair will spend roughly the next day in orbit before attempting to dock with the International Space Station on Sunday morning.",
         "image": "https://resizer.mail.ru/p/056d225b-1de8-5403-ab93-2c197ae18833/AQAK_5G_Q7lPPSm3E-hogOOMWHZ1QA4G54CbHZINjTltkuZrMUa35H3oXZWvDzY5uNyZD_W9dqdjAvUupSlZEBI54PI.png"
       },
       {
         "id": "2",
-        "title": "NASA's Perseverance Rover Lands on Mars",
+        "title": "NASA's Perseverance Rover Searches on Mars",
         "date": "2024-02-20",
         "source": "NASA News",
         "category": "Mars",
-        "description": "NASA's Perseverance rover successfully landed...",
+        "description": "NASA's Perseverance rover...",
         "content": "The Mars 2020 Perseverance Rover searches for signs of ancient microbial life, to advance NASA's quest to explore the past habitability of Mars. The rover is collecting core samples of Martian rock and regolith (broken rock and soil), for potential pickup by a future mission that would bring them to Earth for detailed study.\n\nNASA chose Jezero Crater as the landing site for the Perseverance rover. Scientists believe the area was once flooded with water and was home to an ancient river delta. The process of landing site selection involved a combination of mission team members and scientists from around the world, who carefully examined more than 60 candidate locations on the Red Planet. After the exhaustive five-year study of potential sites, each with its own unique characteristics and appeal, Jezero rose to the top.\n\nJezero Crater tells a story of the on-again, off-again nature of the wet past of Mars. More than 3.5 billion years ago, river channels spilled over the crater wall and created a lake. Scientists see evidence that water carried clay minerals from the surrounding area into the crater lake. Conceivably, microbial life could have lived in Jezero during one or more of these wet times. If so, signs of their remains might be found in lakebed or shoreline sediments. Scientists will study how the region formed and evolved, seek signs of past life, and collect samples of Mars rock and soil that might preserve these signs.\n\nJezero Crater is 28 miles (45 kilometers) wide, and is located on the western edge of a flat plain called Isidis Planitia, which lies just north of the Martian equator. The landing site is about 2,300 miles (3,700 kilometers) from Curiosity's landing site in Gale Crater.",
         "image": "https://cdn.iz.ru/sites/default/files/styles/1920x1080/public/article-2021-02/20210219_gaf_x99_003_1.jpg?itok=vmd3GFaD"
       },
@@ -42,13 +42,13 @@
       },
       {
         "id": "5",
-        "title": "SpaceX to Launch New Satellite Network",
-        "date": "2024-05-01",
+        "title": "SpaceX Starlink Falcon 9 Rocket Launch",
+        "date": "2024-10-28",
         "source": "SpaceX News",
         "category": "SpaceX",
-        "description": "SpaceX is preparing to launch a new constellation of satellites...",
-        "content": "This network will improve global communications...",
-        "image": "https://example.com/image5.jpg"
+        "description": "SpaceX is preparing to launch...",
+        "content": "The SpaceX Falcon 9 rocket launch on October 26, 2024, was another pivotal moment in satellite technology, marking the deployment of 22 Starlink satellites into orbit.  This launch, conducted from Florida, continues to push the boundaries of space exploration and satellite communications, further establishing SpaceX’s dominance in the field. But what exactly happened during this historic event, and how does it impact the future of global internet connectivity? At the core of the October 26 mission was the Falcon 9, a two-stage rocket designed and manufactured by SpaceX. Known for its reusability, the Falcon 9 has revolutionized space travel, reducing the cost of launches while increasing efficiency. On this particular day, the propellant loading began smoothly, with no weather or technical delays threatening the launch.",
+        "image": "https://cms.accuweather.com/wp-content/uploads/2024/07/AP233140714918421.jpg?w=1024"
       },
       {
         "id": "6",
@@ -57,28 +57,18 @@
         "source": "NASA News",
         "category": "Mars",
         "description": "NASA has announced its next mission to Mars...",
-        "content": "The mission will focus on sampling soil and atmosphere...",
-        "image": "https://example.com/image6.jpg"
+        "content": "In May 2017, Greg Williams, deputy associate administrator for policy and plans at Nasa, outlined the space agency's four stage plan that it hopes will one day allow humans to visit Mars, as well as its expected time-frame. Phase one and two will involve multiple trips to lunar space, to allow for construction of a habitat which will provide a staging area for the journey. The last piece of delivered hardware would be the actual Deep Space Transport vehicle that would later be used to carry a crew to Mars. And a year-long simulation of life on Mars will be conducted in 2027.  Phase three and and four will begin after 2030 and will involve sustained crew expeditions to the Martian system and surface of Mars.",
+        "image": "https://s.yimg.com/ny/api/res/1.2/1F1PzMH0IcdHFN1TsFrazw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://s.yimg.com/os/creatr-uploaded-images/2021-02/4cbea370-6624-11eb-aa1c-a8d84c3678b7"
       },
       {
         "id": "7",
-        "title": "SpaceX's Starship Prepares for First Launch",
-        "date": "2024-07-22",
-        "source": "SpaceX News",
-        "category": "SpaceX",
-        "description": "SpaceX is ready to launch its Starship rocket...",
-        "content": "The Starship aims to revolutionize space travel...",
-        "image": "https://example.com/image7.jpg"
-      },
-      {
-        "id": "8",
-        "title": "NASA's Artemis Mission to the Moon",
-        "date": "2024-08-30",
-        "source": "NASA News",
-        "category": "NASA",
-        "description": "NASA's Artemis program will take humans back to the Moon...",
-        "content": "The first uncrewed test flight is scheduled for next year...",
-        "image": "https://example.com/image8.jpg"
+        "title": "ESA's Mars Express: Live Streaming From Mars for the First Time",
+        "date": "2023-06-2",
+        "source": "ESA News",
+        "category": "Mars",
+        "description": "Live streaming srom Mars for the first time...",
+        "content": "The European Space Agency (ESA) is hosting a one-hour Mars livestream on June 2, 2023, for the 20th anniversary of Mars Express. Direct images from Mars will be broadcast roughly every 50 seconds via the Visual Monitoring Camera, marking a first in space livestreaming. Despite an 18-minute delay due to light travel and signal processing, this initiative will bring Mars to Earth in as close to real-time as currently possible.",
+        "image": "https://i.ytimg.com/vi/TIg9VJOLMkk/maxresdefault.jpg"
       }
     ]
   }
